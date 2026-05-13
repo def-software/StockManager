@@ -1,0 +1,14 @@
+{
+  "name": "Remix: StockMaster - Precision Inventory System",
+  "description": "Professional real-time inventory manager with a simulated barcode scanner, point-of-sale transaction cart, and Gemini AI powered business intelligence.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Simulated Barcode Scanner",
+    "Point-of-Sale (POS) Integration",
+    "Gemini AI Business Assistant",
+    "Interactive Inventory Logs",
+    "Product Catalog Management"
+  ]
+}
